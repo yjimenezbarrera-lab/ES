@@ -1,0 +1,23 @@
+{
+  "name": "composio-mcp-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI agent that uses Composio's MCP server to access external tools (Gmail, Slack, GitHub, etc.)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.110.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
+  }
+}
